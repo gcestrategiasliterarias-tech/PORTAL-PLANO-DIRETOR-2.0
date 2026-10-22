@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-petrol: #1e3f53;
+  --color-petrol-hover: #163040;
+  --color-petrol-active: #102330;
+  --color-petrol-light: #2b5773;
+  --color-petrol-muted: rgba(30, 63, 83, 0.7);
+  --color-petrol-subtle: rgba(30, 63, 83, 0.12);
+  --color-petrol-border: rgba(30, 63, 83, 0.2);
+  --color-canvas: #f1f1f1;
+  --color-canvas-card: #ffffff;
+  --color-canvas-subtle: #f8f9fa;
+  --font-sans: "Poppins", system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: var(--color-canvas);
+  color: var(--color-petrol);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
+
+/* Custom scrollbars matching the brand */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(30, 63, 83, 0.25);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(30, 63, 83, 0.5);
+}

@@ -1,0 +1,8 @@
+{
+  "name": "(Remix)Plano Diretor | GC Estratégias Literárias",
+  "description": "Portal web oficial do programa de mentoria Plano Diretor da GC Estratégias Literárias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

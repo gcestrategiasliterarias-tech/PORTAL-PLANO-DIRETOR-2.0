@@ -1,0 +1,645 @@
+{
+  "users": [
+    {
+      "id": "usr_admin_gisella",
+      "fullName": "Gisella Cassol",
+      "normalizedName": "gisella cassol",
+      "role": "admin",
+      "status": "approved",
+      "recoveryEmail": "gisella@gcestrategiasliterarias.com.br",
+      "specialty": "Equipe",
+      "bio": "Diretora e Mentora Principal da GC Estratégias Literárias.",
+      "passwordHash": "360c1bd48e47ba3065ddbb124171c6a772be00581b5b41b3232550a4e19fa6da16f6bd5ed450f9c07a877366633394defa2ad3ab96c163fe4d8797c2551bbbe8",
+      "salt": "9345986e881dd1d1041ec9156660d115",
+      "createdAt": "2026-10-21T17:55:49.576Z",
+      "approvedAt": "2026-10-21T17:55:49.576Z"
+    },
+    {
+      "id": "usr_admin_milena",
+      "fullName": "Milena Barlavento",
+      "normalizedName": "milena barlavento",
+      "role": "admin",
+      "status": "approved",
+      "recoveryEmail": "milena@gcestrategiasliterarias.com.br",
+      "specialty": "Equipe",
+      "bio": "Coordenadora e Mentora da GC Estratégias Literárias.",
+      "passwordHash": "52804be37a4ce9e419960b80be7c62a13ac4fa899a054f58c00641397f9cced0dcbdec661d0f9bb8b6845ec737d6e8a66b2888f41f5e0213916a5832e0373cb6",
+      "salt": "6bfda36e0e76a9771fdb672bdb45c418",
+      "createdAt": "2026-10-21T17:55:49.576Z",
+      "approvedAt": "2026-10-21T17:55:49.576Z"
+    },
+    {
+      "id": "usr_1792605364073_98d60b59",
+      "fullName": "Marina Silva Escritora",
+      "normalizedName": "marina silva escritora",
+      "role": "mentee",
+      "status": "approved",
+      "recoveryEmail": "marina@exemplo.com",
+      "specialty": "Escritor(a)",
+      "passwordHash": "c89e72dfebef10be52e39b022d6156000d79237268b2fad37d101bf33c358cce50c7c2b04667bb0ae4f699f7a3d329e2418504fa123feb3671cb7247fb049d0c",
+      "salt": "6854d79e39fbfb0feca5ac88b07fe1e4",
+      "createdAt": "2026-10-21T17:56:04.073Z",
+      "approvedAt": "2026-10-21T17:56:11.981Z"
+    },
+    {
+      "id": "usr_1792608188433_c62e429f",
+      "fullName": "Rodrigo Mentorando 1792608188335",
+      "normalizedName": "rodrigo mentorando 1792608188335",
+      "role": "mentee",
+      "status": "pending",
+      "recoveryEmail": "rodrigo@exemplo.com",
+      "specialty": "Escritor(a)",
+      "passwordHash": "77ce6ea31e1e6ff6e9c4e542532c37ee04786495bc7c704f91931d4d0a5f3a34ce48f05b703becfa4540c366f9967fbad4383d8930a42814acfc053c50d3298e",
+      "salt": "43e8ab84c046d7ede8f45253668b2e07",
+      "createdAt": "2026-10-21T18:43:08.433Z"
+    },
+    {
+      "id": "usr_1792608236044_0060efda",
+      "fullName": "Rodrigo Mentorando 1792608235959",
+      "normalizedName": "rodrigo mentorando 1792608235959",
+      "role": "mentee",
+      "status": "approved",
+      "recoveryEmail": "rodrigo@exemplo.com",
+      "specialty": "Escritor(a)",
+      "passwordHash": "aa0f4adeaf30d0354b34fa813d864cc8aae060e826b3ee24eaf5039a107e02474b4911ef087f820b7fa6bafd9b3cc745ebe876991a90cb39a365b11a27b8caa8",
+      "salt": "81c8a277fdfc97e60d23f860e99e8dc6",
+      "createdAt": "2026-10-21T18:43:56.044Z",
+      "approvedAt": "2026-10-21T18:43:56.053Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "c291b932529ecad8b3e45914b496ded043090315244d2c6bb430a19cc9889a57",
+      "userId": "usr_admin_gisella",
+      "createdAt": "2026-10-21T17:55:59.155Z",
+      "expiresAt": "2026-10-28T17:55:59.155Z"
+    },
+    {
+      "token": "aa38c03d2382eb4926891dd7d22b1241a86bb643cd9f03e1c57488ad45c09897",
+      "userId": "usr_admin_gisella",
+      "createdAt": "2026-10-21T17:56:11.957Z",
+      "expiresAt": "2026-10-28T17:56:11.957Z"
+    },
+    {
+      "token": "363703003c817aba999de1b24766fe3360b236ca00c3efd0cf200b1f13b411bb",
+      "userId": "usr_1792605364073_98d60b59",
+      "createdAt": "2026-10-21T17:56:15.552Z",
+      "expiresAt": "2026-10-28T17:56:15.552Z"
+    },
+    {
+      "token": "3a2404701f10f461c8e963ebea4e4a907fe39d38e1808db8c5cc27899ed22b09",
+      "userId": "usr_admin_gisella",
+      "createdAt": "2026-10-21T18:41:20.311Z",
+      "expiresAt": "2026-10-28T18:41:20.311Z"
+    },
+    {
+      "token": "909559c98b4d7f2efb9b8dcd0de9d040bc0c8f8d2fa74937fc0dc9ada596341b",
+      "userId": "usr_admin_gisella",
+      "createdAt": "2026-10-21T18:42:38.429Z",
+      "expiresAt": "2026-10-28T18:42:38.429Z"
+    },
+    {
+      "token": "cb5ef5fb16e79355c55b24cb5a35f5ebb3a38dbb20d903cd177114c6cf9799b0",
+      "userId": "usr_admin_gisella",
+      "createdAt": "2026-10-21T18:43:08.322Z",
+      "expiresAt": "2026-10-28T18:43:08.322Z"
+    },
+    {
+      "token": "14ac9ac199a391336b8f6332c65d66480df0227965f2111de6ca634fb397835a",
+      "userId": "usr_admin_gisella",
+      "createdAt": "2026-10-21T18:43:55.948Z",
+      "expiresAt": "2026-10-28T18:43:55.948Z"
+    },
+    {
+      "token": "e80cc5937d0acb872d7666603c0fb9383481e26993c60544d2f8a3cc9c9a6555",
+      "userId": "usr_1792608236044_0060efda",
+      "createdAt": "2026-10-21T18:43:56.154Z",
+      "expiresAt": "2026-10-28T18:43:56.154Z"
+    },
+    {
+      "token": "73b72d5d8b43ced22b309c364382e1c98304f5e62418e4b1602dc5b9a2fe37e1",
+      "userId": "usr_admin_gisella",
+      "createdAt": "2026-10-22T11:50:56.986Z",
+      "expiresAt": "2026-10-29T11:50:56.986Z"
+    }
+  ],
+  "recoveryTokens": [],
+  "notices": [
+    {
+      "id": "ntc_1792608236189",
+      "title": "Aviso Confidencial Rascunho",
+      "message": "Apenas equipe deve ver enquanto rascunho.",
+      "priority": "Alta",
+      "targetUserIds": "all",
+      "attachments": [],
+      "published": false,
+      "createdAt": "2026-10-21T18:43:56.189Z",
+      "authorName": "Gisella Cassol"
+    },
+    {
+      "id": "ntc_1",
+      "title": "Boas-vindas ao Portal Oficial do Plano Diretor",
+      "message": "Sejam bem-vindos ao ambiente exclusivo da mentoria literária. Aqui você encontrará seu calendário editorial, materiais das aulas em grupo, registros de evolução, tarefas, devolutivas e a IA Editorial para alavancar seu projeto.",
+      "priority": "Alta",
+      "targetUserIds": "all",
+      "published": true,
+      "createdAt": "2026-10-21T17:55:49.576Z",
+      "authorName": "Gisella Cassol"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_1",
+      "title": "Aula Inaugural e Alinhamento Estratégico",
+      "description": "Encontro geral de acolhimento e apresentação do ciclo de mentoria com Gisella Cassol e Milena Barlavento.",
+      "date": "2026-11-04",
+      "startTime": "19:30",
+      "endTime": "21:00",
+      "host": "Gisella Cassol & Milena Barlavento",
+      "meetUrl": "https://meet.google.com/pdr-gc-mentoria",
+      "targetUserIds": "all",
+      "status": "Confirmado",
+      "createdAt": "2026-10-21T17:55:49.576Z"
+    },
+    {
+      "id": "evt_1792608236178",
+      "title": "Masterclass: Da Ideia ao Primeiro Capítulo",
+      "description": "Aula ao vivo com análise de primeiras páginas e abertura de conflitos.",
+      "date": "2026-06-10",
+      "startTime": "19:30",
+      "endTime": "21:00",
+      "host": "Equipe GC",
+      "meetUrl": "https://meet.google.com/test-plano-diretor",
+      "courseId": "",
+      "targetUserIds": "all",
+      "status": "Confirmado",
+      "createdAt": "2026-10-21T18:43:56.178Z"
+    }
+  ],
+  "courses": [
+    {
+      "id": "crs_1",
+      "title": "Aulas tira-dúvidas",
+      "description": "Encontros ao vivo e gravações para esclarecimento de dúvidas e alinhamentos.",
+      "order": 1,
+      "published": true,
+      "isArchived": false,
+      "createdAt": "2026-10-21T17:55:49.576Z"
+    },
+    {
+      "id": "crs_2",
+      "title": "Oficina de escrita criativa",
+      "description": "Práticas de escrita, construção de personagens, enredo e ritmo narrativo.",
+      "order": 2,
+      "published": true,
+      "isArchived": false,
+      "createdAt": "2026-10-21T17:55:49.576Z"
+    },
+    {
+      "id": "crs_3",
+      "title": "Desafios do mês",
+      "description": "Metas e exercícios práticos para manter o ritmo e a produção contínua.",
+      "order": 3,
+      "published": true,
+      "isArchived": false,
+      "createdAt": "2026-10-21T17:55:49.576Z"
+    },
+    {
+      "id": "crs_4",
+      "title": "Calendário de aulas",
+      "description": "Programação completa de encontros, cronogramas e datas especiais.",
+      "order": 4,
+      "published": true,
+      "isArchived": false,
+      "createdAt": "2026-10-21T17:55:49.576Z"
+    },
+    {
+      "id": "crs_5",
+      "title": "Anúncios mensais",
+      "description": "Comunicados oficiais, atualizações do programa e destaques dos mentorados.",
+      "order": 5,
+      "published": true,
+      "isArchived": false,
+      "createdAt": "2026-10-21T17:55:49.576Z"
+    },
+    {
+      "id": "crs_6",
+      "title": "Bate-papo com especialista",
+      "description": "Convidados do mercado editorial, editores, agentes e capistas.",
+      "order": 6,
+      "published": true,
+      "isArchived": false,
+      "createdAt": "2026-10-21T17:55:49.576Z"
+    },
+    {
+      "id": "crs_7",
+      "title": "Tutorias de vídeo",
+      "description": "Orientações práticas de gravação, Reels, iluminação e presença em vídeo.",
+      "order": 7,
+      "published": true,
+      "isArchived": false,
+      "createdAt": "2026-10-21T17:55:49.576Z"
+    },
+    {
+      "id": "crs_8",
+      "title": "Pitch de vendas",
+      "description": "Apresentação comercial do livro para editoras tradicionais e leitores.",
+      "order": 8,
+      "published": true,
+      "isArchived": false,
+      "createdAt": "2026-10-21T17:55:49.576Z"
+    },
+    {
+      "id": "crs_9",
+      "title": "Proposta de Calendário Editorial",
+      "description": "Diretrizes gerais e estratégias mensais de conteúdo para autores e ilustradores.",
+      "order": 9,
+      "published": true,
+      "isArchived": false,
+      "createdAt": "2026-10-21T17:55:49.576Z"
+    }
+  ],
+  "courseContents": [
+    {
+      "id": "cnt_1792605866915",
+      "courseId": "crs_2",
+      "title": "Módulo 1: Construção Psicológica de Personagens",
+      "description": "Aula completa com vídeo gravado, apostila em PDF, exercício do mês e referências complementares.",
+      "contentType": "text",
+      "contentUrl": "",
+      "textContent": "Neste encontro exploramos a diferença entre arcos de transformação positiva, arcos de corrupção e arcos planos. Lembre-se de definir a ferida primordial do protagonista.",
+      "targetUserIds": "all",
+      "published": true,
+      "order": 1,
+      "createdAt": "2026-10-21T18:04:26.915Z"
+    },
+    {
+      "id": "cnt_1792605876545",
+      "courseId": "crs_2",
+      "title": "Módulo 2: O Gancho Perfeito nos Primeiros Capítulos",
+      "description": "Aula com vídeo, PDFs, atividade e links.",
+      "contentType": "Aula Completa",
+      "contentUrl": "",
+      "textContent": "Como prender a atenção do leitor nos 3 primeiros parágrafos.",
+      "videoUrl": "https://www.youtube.com/watch?v=sample",
+      "attachments": [
+        {
+          "name": "Apostila_Ganchos.pdf",
+          "url": "/uploads/apostila_ganchos.pdf",
+          "size": "2.8 MB"
+        }
+      ],
+      "activityPrompt": "Reescrever a abertura do seu livro aplicando uma das 4 técnicas de gancho.",
+      "activityDeadline": "2026-11-25",
+      "externalLinks": [
+        {
+          "title": "Exemplo de abertura de suspense",
+          "url": "https://exemplo.com/abertura"
+        }
+      ],
+      "liveInstructions": "Leitura coletiva na quarta-feira.",
+      "targetUserIds": "all",
+      "published": true,
+      "order": 2,
+      "createdAt": "2026-10-21T18:04:36.545Z"
+    }
+  ],
+  "brandManuals": [],
+  "editorialProposals": [
+    {
+      "id": "prp_1792608236159",
+      "title": "Como estruturar o clímax da sua narrativa sem perder o ritmo",
+      "bigIdea": "Como estruturar o clímax da sua narrativa sem perder o ritmo",
+      "suggestedDate": "2026-05-18",
+      "theme": "",
+      "format": "Carrossel",
+      "funnelStage": "MOFU",
+      "strategicGoal": "",
+      "guidelines": "",
+      "externalRefUrl": "https://www.instagram.com/p/test_sync_1792608236156",
+      "referenceId": "ref_1792608236159",
+      "notes": "Exemplo prático de quebra de expectativa",
+      "status": "Sugerido",
+      "targetUserIds": "all",
+      "createdAt": "2026-10-21T18:43:56.158Z",
+      "updatedAt": "2026-10-21T18:43:56.158Z"
+    },
+    {
+      "id": "prp_1792608188615",
+      "title": "Como estruturar o clímax da sua narrativa sem perder o ritmo",
+      "bigIdea": "Como estruturar o clímax da sua narrativa sem perder o ritmo",
+      "suggestedDate": "2026-05-18",
+      "theme": "",
+      "format": "Carrossel",
+      "funnelStage": "MOFU",
+      "strategicGoal": "",
+      "guidelines": "",
+      "externalRefUrl": "https://www.instagram.com/p/test_sync_1792608188610",
+      "referenceId": "ref_1792608188614",
+      "notes": "Exemplo prático de quebra de expectativa",
+      "status": "Sugerido",
+      "targetUserIds": "all",
+      "createdAt": "2026-10-21T18:43:08.614Z",
+      "updatedAt": "2026-10-21T18:43:08.614Z"
+    },
+    {
+      "id": "prp_1792608158462",
+      "title": "Como estruturar o clímax da sua narrativa sem perder o ritmo",
+      "bigIdea": "Como estruturar o clímax da sua narrativa sem perder o ritmo",
+      "suggestedDate": "2026-05-18",
+      "theme": "",
+      "format": "Carrossel",
+      "funnelStage": "MOFU",
+      "strategicGoal": "",
+      "guidelines": "",
+      "externalRefUrl": "https://www.instagram.com/p/test_sync_1792608158459",
+      "referenceId": "ref_1792608158462",
+      "notes": "Exemplo prático de quebra de expectativa",
+      "status": "Sugerido",
+      "targetUserIds": "all",
+      "createdAt": "2026-10-21T18:42:38.462Z",
+      "updatedAt": "2026-10-21T18:42:38.462Z"
+    },
+    {
+      "id": "prp_1792608080452",
+      "title": "3 Segredos para construir diálogos marcantes em romances",
+      "bigIdea": "3 Segredos para construir diálogos marcantes em romances",
+      "suggestedDate": "2026-11-12",
+      "theme": "",
+      "format": "Reels",
+      "funnelStage": "TOFU",
+      "strategicGoal": "",
+      "guidelines": "",
+      "externalRefUrl": "https://www.instagram.com/reel/dialogos_marcantes/",
+      "referenceId": "ref_1792608080452",
+      "notes": "Usar corte rápido e legendas contrastadas.",
+      "status": "Sugerido",
+      "targetUserIds": "all",
+      "createdAt": "2026-10-21T18:41:20.452Z",
+      "updatedAt": "2026-10-21T18:41:20.452Z"
+    }
+  ],
+  "editorialCalendars": [
+    {
+      "id": "cal_1792608236167",
+      "userId": "usr_1792608236044_0060efda",
+      "title": "Como estruturar o clímax da sua narrativa sem perder o ritmo",
+      "plannedDate": "2026-05-18",
+      "format": "Carrossel",
+      "theme": "MOFU",
+      "goal": "MOFU · Engajamento",
+      "status": "Planejado",
+      "scriptOrCaption": "",
+      "referenceLinks": "https://www.instagram.com/p/test_sync_1792608236156",
+      "notes": "Observações da equipe: Exemplo prático de quebra de expectativa",
+      "fromProposalId": "prp_1792608236159",
+      "createdAt": "2026-10-21T18:43:56.167Z",
+      "updatedAt": "2026-10-21T18:43:56.167Z"
+    }
+  ],
+  "contentReferences": [
+    {
+      "id": "ref_1792608236159",
+      "title": "Como estruturar o clímax da sua narrativa sem perder o ritmo",
+      "url": "https://www.instagram.com/p/test_sync_1792608236156",
+      "platform": "Instagram",
+      "category": "Geral",
+      "format": "Carrossel",
+      "targetAudience": "Escritores",
+      "description": "Adicionada automaticamente da Proposta Editorial (2026-05-18): Como estruturar o clímax da sua narrativa sem perder o ritmo",
+      "notes": "Exemplo prático de quebra de expectativa",
+      "tags": [
+        "Carrossel",
+        "MOFU"
+      ],
+      "createdAt": "2026-10-21T18:43:56.158Z",
+      "updatedAt": "2026-10-21T18:43:56.158Z"
+    },
+    {
+      "id": "ref_1792608188614",
+      "title": "Como estruturar o clímax da sua narrativa sem perder o ritmo",
+      "url": "https://www.instagram.com/p/test_sync_1792608188610",
+      "platform": "Instagram",
+      "category": "Geral",
+      "format": "Carrossel",
+      "targetAudience": "Escritores",
+      "description": "Adicionada automaticamente da Proposta Editorial (2026-05-18): Como estruturar o clímax da sua narrativa sem perder o ritmo",
+      "notes": "Exemplo prático de quebra de expectativa",
+      "tags": [
+        "Carrossel",
+        "MOFU"
+      ],
+      "createdAt": "2026-10-21T18:43:08.614Z",
+      "updatedAt": "2026-10-21T18:43:08.614Z"
+    },
+    {
+      "id": "ref_1792608158462",
+      "title": "Como estruturar o clímax da sua narrativa sem perder o ritmo",
+      "url": "https://www.instagram.com/p/test_sync_1792608158459",
+      "platform": "Instagram",
+      "category": "Geral",
+      "format": "Carrossel",
+      "targetAudience": "Escritores",
+      "description": "Adicionada automaticamente da Proposta Editorial (2026-05-18): Como estruturar o clímax da sua narrativa sem perder o ritmo",
+      "notes": "Exemplo prático de quebra de expectativa",
+      "tags": [
+        "Carrossel",
+        "MOFU"
+      ],
+      "createdAt": "2026-10-21T18:42:38.462Z",
+      "updatedAt": "2026-10-21T18:42:38.462Z"
+    },
+    {
+      "id": "ref_1792608080452",
+      "title": "3 Segredos para construir diálogos marcantes em romances",
+      "url": "https://www.instagram.com/reel/dialogos_marcantes/",
+      "platform": "Instagram",
+      "category": "Geral",
+      "format": "Reels",
+      "targetAudience": "Ambos",
+      "description": "Adicionada automaticamente da Proposta Editorial (2026-11-12): 3 Segredos para construir diálogos marcantes em romances",
+      "notes": "Usar corte rápido e legendas contrastadas.",
+      "tags": [
+        "Reels",
+        "TOFU"
+      ],
+      "createdAt": "2026-10-21T18:41:20.452Z",
+      "updatedAt": "2026-10-21T18:41:20.452Z"
+    },
+    {
+      "id": "ref_1",
+      "title": "Estrutura de Carrossel de Bastidores Literários",
+      "url": "https://instagram.com/gcestrategiasliterarias",
+      "platform": "Instagram",
+      "category": "Bastidores",
+      "format": "Carrossel",
+      "targetAudience": "Ambos",
+      "description": "Demonstração de como mostrar o processo criativo de um livro sem dar spoilers da história.",
+      "notes": "Excelente para engajamento e gerar curiosidade no público leitor.",
+      "tags": [
+        "bastidores",
+        "carrossel",
+        "processocriativo"
+      ],
+      "createdAt": "2026-10-21T17:55:49.576Z",
+      "updatedAt": "2026-10-21T17:55:49.576Z"
+    },
+    {
+      "id": "ref_2",
+      "title": "Reels: 3 Erros Comuns ao Enviar Originais para Editoras",
+      "url": "https://instagram.com/gcestrategiasliterarias",
+      "platform": "Instagram",
+      "category": "Carreira",
+      "format": "Reels",
+      "targetAudience": "Escritores",
+      "description": "Vídeo rápido de 45 segundos com gancho forte nos primeiros 3 segundos.",
+      "notes": "Ótima retenção de público.",
+      "tags": [
+        "editoras",
+        "carreira",
+        "reels"
+      ],
+      "createdAt": "2026-10-21T17:55:49.576Z",
+      "updatedAt": "2026-10-21T17:55:49.576Z"
+    },
+    {
+      "id": "ref_3",
+      "title": "Análise de Capa e Posicionamento Editorial",
+      "url": "https://youtube.com",
+      "platform": "YouTube",
+      "category": "Design & Capas",
+      "format": "Vídeo longo",
+      "targetAudience": "Ilustradores",
+      "description": "Estudo de caso detalhando tipografia e ilustração de capa para público infantojuvenil.",
+      "notes": "Referência visual para ilustradores e autores.",
+      "tags": [
+        "capa",
+        "ilustracao",
+        "design"
+      ],
+      "createdAt": "2026-10-21T17:55:49.576Z",
+      "updatedAt": "2026-10-21T17:55:49.576Z"
+    }
+  ],
+  "ideas": [],
+  "books": [],
+  "projects": [],
+  "devolutivas": [
+    {
+      "id": "dev_1792608236198",
+      "userId": "usr_1792608236044_0060efda",
+      "sessionDate": "2026-05-20",
+      "title": "Devolutiva Inicial de Originalidade",
+      "mainText": "Texto excelente com voz autêntica.",
+      "pointsOfAttention": "",
+      "recommendations": "",
+      "nextSteps": "",
+      "attachments": [],
+      "internalNotes": "Nota interna estritamente confidencial para a equipe da mentoria.",
+      "isPublishedToMentee": true,
+      "createdAt": "2026-10-21T18:43:56.198Z",
+      "updatedAt": "2026-10-21T18:43:56.198Z"
+    },
+    {
+      "id": "dev_1792605391579",
+      "userId": "usr_1792605364073_98d60b59",
+      "sessionDate": "2026-11-05",
+      "title": "Primeira Mentoria Individual de Alinhamento",
+      "mainText": "Excelente enredo inicial com ritmo cativante.",
+      "pointsOfAttention": "Cuidar a consistência do narrador em primeira pessoa.",
+      "recommendations": "Ler capítulo 4 com voz alta.",
+      "nextSteps": "Revisar cena do clímax.",
+      "attachments": [],
+      "internalNotes": "SEGREDO INTERNO DA EQUIPE: Mentorado demonstrou ansiedade com prazo de publicação. Manter apoio acolhedor.",
+      "isPublishedToMentee": true,
+      "createdAt": "2026-10-21T17:56:31.579Z",
+      "updatedAt": "2026-10-21T17:56:31.579Z"
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "chk_1",
+      "title": "Checkpoint Mensal de Evolução Literária",
+      "description": "Instrumento de acompanhamento da mentoria literária para registrar teu progresso, pontos de atenção e metas do ciclo.",
+      "isPublished": true,
+      "questions": [
+        {
+          "id": "q1",
+          "label": "Quantas páginas ou palavras você escreveu/produziu no último mês?",
+          "type": "shortText",
+          "required": true,
+          "helpText": "Ex.: 35 páginas, 8.500 palavras, 6 ilustrações finalizadas"
+        },
+        {
+          "id": "q2",
+          "label": "Em qual etapa do teu projeto você se encontra atualmente?",
+          "type": "singleChoice",
+          "options": [
+            "Estruturação de enredo / sinopse",
+            "Primeiro rascunho em andamento",
+            "Rascunho finalizado",
+            "Revisão e leitura crítica",
+            "Preparação de proposta para editora",
+            "Ilustração e diagramação"
+          ],
+          "required": true
+        },
+        {
+          "id": "q3",
+          "label": "Qual foi o principal desafio ou ponto de travamento neste ciclo?",
+          "type": "text",
+          "required": true,
+          "helpText": "Descreva livremente bloqueios de escrita, coerência, tempo ou marketing."
+        },
+        {
+          "id": "q4",
+          "label": "Como está o ritmo de postagens e presença no Instagram/Redes?",
+          "type": "singleChoice",
+          "options": [
+            "Constante (3x ou mais por semana)",
+            "Moderado (1 a 2x por semana)",
+            "Irregular",
+            "Pausado"
+          ],
+          "required": true
+        },
+        {
+          "id": "q5",
+          "label": "Quais são as 2 principais metas para o próximo mês?",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "createdAt": "2026-10-21T17:55:49.576Z",
+      "updatedAt": "2026-10-21T17:55:49.576Z"
+    }
+  ],
+  "checkpointSubmissions": [],
+  "appointments": [],
+  "tasks": [],
+  "goals": [],
+  "financialRecords": [],
+  "contractTemplates": [
+    {
+      "id": "tmpl_1",
+      "title": "Modelo de Autorização de Direitos e Imagem",
+      "description": "Documento padrão para cessão e uso de ilustrações e textos em publicações coletivas ou antologias.",
+      "fileName": "Modelo_Autorizacao_Direitos_GC.pdf",
+      "fileUrl": "/uploads/sample_contrato_direitos.pdf",
+      "updatedAt": "2026-10-21T17:55:49.576Z",
+      "createdAt": "2026-10-21T17:55:49.576Z"
+    },
+    {
+      "id": "tmpl_2",
+      "title": "Checklist de Contrato Editorial Tradicional",
+      "description": "Guia de pontos cruciais a serem observados antes de assinar contrato com editoras comerciais.",
+      "fileName": "Checklist_Contrato_Editorial.pdf",
+      "fileUrl": "/uploads/sample_checklist_editorial.pdf",
+      "updatedAt": "2026-10-21T17:55:49.576Z",
+      "createdAt": "2026-10-21T17:55:49.576Z"
+    }
+  ],
+  "portfolioItems": [],
+  "professionalPhotos": [],
+  "aiSummaries": []
+}
